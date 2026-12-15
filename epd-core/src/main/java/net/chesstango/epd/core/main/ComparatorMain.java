@@ -29,8 +29,11 @@ public class ComparatorMain {
 
         Path suiteParentDirectory = Path.of("C:\\java\\projects\\chess\\chess-utils\\testing\\EPD\\database");
 
-        new ComparatorMain(suiteParentDirectory, "depth-7-2026-09-15-00-05-v1.10.0")
-                .addSession("depth-7-2026-10-09-10-24-v1.11.0")
+        new ComparatorMain(suiteParentDirectory, "depth-6-2026-12-14-13-43-v1.12.0-SNAPSHOT")
+                //.addSession("depth-6-2026-12-13-09-08-v1.12.0-SNAPSHOT")
+                .addSession("depth-6-2026-12-14-14-52-v1.12.0-SNAPSHOT")
+                //
+                //
                 //
                 //
                 .execute();

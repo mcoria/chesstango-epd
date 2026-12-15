@@ -37,7 +37,7 @@ public class SearchSupplier implements Supplier<Search> {
 
                 .withKillerMoveSorter()
                 .withRecaptureSorter()
-                .withMvvLvaSorter()
+                //.withMvvLvaSorter()
 
                 .withAspirationWindows()
 
@@ -59,7 +59,7 @@ public class SearchSupplier implements Supplier<Search> {
 
                 .withKillerMoveSorter()
                 .withRecaptureSorter()
-                .withMvvLvaSorter()
+                //.withMvvLvaSorter()
 
                 .withAspirationWindows()
 
